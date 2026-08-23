@@ -1,0 +1,37 @@
+{
+  "photos": [
+    { "id": "photo-01", "src": "/assets/photos/IMG-20260821-WA0019.jpg", "category": "moments" },
+    { "id": "photo-02", "src": "/assets/photos/IMG-20260821-WA0020.jpg", "category": "moments" },
+    { "id": "photo-03", "src": "/assets/photos/IMG-20260821-WA0021.jpg", "category": "moments" },
+    { "id": "photo-04", "src": "/assets/photos/IMG-20260821-WA0022.jpg", "category": "moments" },
+    { "id": "photo-05", "src": "/assets/photos/IMG-20260821-WA0023.jpg", "category": "moments" },
+    { "id": "photo-06", "src": "/assets/photos/IMG-20260821-WA0024.jpg", "category": "moments" },
+    { "id": "photo-07", "src": "/assets/photos/IMG-20260821-WA0025.jpg", "category": "moments" },
+    { "id": "photo-08", "src": "/assets/photos/IMG-20260821-WA0029.jpg", "category": "moments" },
+    { "id": "photo-09", "src": "/assets/photos/IMG-20260821-WA0031.jpg", "category": "moments" },
+    { "id": "photo-10", "src": "/assets/photos/IMG-20260821-WA0032.jpg", "category": "moments" },
+    { "id": "photo-11", "src": "/assets/photos/IMG-20260821-WA0033.jpg", "category": "moments" },
+    { "id": "photo-12", "src": "/assets/photos/IMG-20260821-WA0034.jpg", "category": "moments" },
+    { "id": "photo-13", "src": "/assets/photos/IMG-20260821-WA0035.jpg", "category": "moments" },
+    { "id": "photo-14", "src": "/assets/photos/IMG-20260821-WA0036.jpg", "category": "moments" },
+    { "id": "photo-15", "src": "/assets/photos/IMG-20260821-WA0037.jpg", "category": "moments" },
+    { "id": "photo-16", "src": "/assets/photos/IMG-20260821-WA0038.jpg", "category": "moments" },
+    { "id": "photo-17", "src": "/assets/photos/IMG-20260821-WA0039.jpg", "category": "moments" },
+    { "id": "photo-18", "src": "/assets/photos/IMG-20260821-WA0040.jpg", "category": "moments" },
+    { "id": "photo-19", "src": "/assets/photos/IMG-20260821-WA0041.jpg", "category": "moments" },
+    { "id": "photo-20", "src": "/assets/photos/IMG-20260823-WA0006.jpg", "category": "moments" },
+    { "id": "photo-21", "src": "/assets/photos/IMG-20260823-WA0007.jpg", "category": "moments" },
+    { "id": "photo-22", "src": "/assets/photos/IMG-20260823-WA0008.jpg", "category": "moments" },
+    { "id": "photo-23", "src": "/assets/photos/IMG-20260823-WA0009.jpg", "category": "moments" },
+    { "id": "photo-24", "src": "/assets/photos/IMG-20260823-WA0012.jpg", "category": "moments" },
+    { "id": "photo-25", "src": "/assets/photos/IMG-20260823-WA0013.jpg", "category": "moments" },
+    { "id": "photo-26", "src": "/assets/photos/IMG-20260823-WA0014.jpg", "category": "moments" },
+    { "id": "photo-27", "src": "/assets/photos/IMG-20260823-WA0015.jpg", "category": "moments" },
+    { "id": "photo-28", "src": "/assets/photos/IMG-20260823-WA0016.jpg", "category": "moments" },
+    { "id": "photo-29", "src": "/assets/photos/IMG-20260823-WA0017.jpg", "category": "moments" }
+  ],
+  "videos": [
+    { "id": "video-01", "src": "/assets/videos/VID-20260823-WA0010.mp4", "category": "moments" },
+    { "id": "video-02", "src": "/assets/videos/VID-20260823-WA0011.mp4", "category": "moments" }
+  ]
+}

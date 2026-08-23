@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeInScale {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+  }
+
+  @keyframes slideInFromBottom {
+    from { opacity: 0; transform: translateY(60px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes glowPulse {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+  }
+
+  @keyframes rotateGlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes fireworkBurst {
+    0% { transform: scale(0); opacity: 1; }
+    50% { opacity: 1; }
+    100% { transform: scale(1.5); opacity: 0; }
+  }
+
+  @keyframes confettiFall {
+    0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+  }
+
+  @keyframes starTwinkle {
+    0%, 100% { opacity: 0.3; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+
+  @keyframes constellationDraw {
+    from { stroke-dashoffset: 1000; }
+    to { stroke-dashoffset: 0; }
+  }
+
+  @keyframes portalOpen {
+    from { transform: scale(0.8); opacity: 0; filter: blur(8px); }
+    to { transform: scale(1); opacity: 1; filter: blur(0); }
+  }
+
+  @keyframes textReveal {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0 0% 0 0); }
+  }
+
+  @keyframes particleFloat {
+    0% { transform: translateY(0) translateX(0) scale(1); opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-60px) translateX(20px) scale(0); opacity: 0; }
+  }
+
+  @keyframes orbitSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes pulseRing {
+    0% { transform: scale(1); opacity: 0.4; }
+    100% { transform: scale(1.5); opacity: 0; }
+  }
+
+  @keyframes typewriter {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+
+  @keyframes blink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #ffb3ad; }
+  }
+
+  @keyframes musicBar {
+    0%, 100% { height: 4px; }
+    50% { height: 16px; }
+  }
+
+  @keyframes floatText {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-6px) scale(1.05); }
+  }
+
+  @keyframes sphereRotate {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+  }
+
+  @keyframes bubbleFloat {
+    0% { transform: translateY(100%) scale(0.8); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-100vh) scale(1.1); opacity: 0; }
+  }
+}
+
+.anim-fade-in { animation: fadeIn 0.6s ease-out forwards; }
+.anim-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+.anim-fade-in-scale { animation: fadeInScale 0.5s ease-out forwards; }
+.anim-fade-out { animation: fadeOut 0.4s ease-in forwards; }
+.anim-slide-in-bottom { animation: slideInFromBottom 0.6s ease-out forwards; }
+.anim-glow-pulse { animation: glowPulse 3s ease-in-out infinite; }
+.anim-float { animation: float 4s ease-in-out infinite; }
+.anim-shimmer { animation: shimmer 3s linear infinite; }
+.anim-rotate-glow { animation: rotateGlow 8s linear infinite; }
+.anim-portal-open { animation: portalOpen 0.8s ease-out forwards; }
+.anim-text-reveal { animation: textReveal 1s ease-out forwards; }
+.anim-orbit-spin { animation: orbitSpin 20s linear infinite; }
+.anim-pulse-ring { animation: pulseRing 2s ease-out infinite; }
+.anim-star-twinkle { animation: starTwinkle 3s ease-in-out infinite; }
+.anim-music-bar { animation: musicBar 0.8s ease-in-out infinite; }
+.anim-float-text { animation: floatText 2s ease-in-out infinite; }
+
+.anim-delay-100 { animation-delay: 100ms; }
+.anim-delay-200 { animation-delay: 200ms; }
+.anim-delay-300 { animation-delay: 300ms; }
+.anim-delay-500 { animation-delay: 500ms; }
+.anim-delay-700 { animation-delay: 700ms; }
+.anim-delay-1000 { animation-delay: 1000ms; }
+.anim-delay-1500 { animation-delay: 1500ms; }
+.anim-delay-2000 { animation-delay: 2000ms; }
+.anim-delay-3000 { animation-delay: 3000ms; }

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secret Planet - GIMA XIX</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#5a1a19",
+                    "surface": "#141313",
+                    "background": "#141313",
+                    "surface-container-highest": "#353434",
+                    "on-primary-fixed": "#1c1b1b",
+                    "error-container": "#93000a",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "tertiary-fixed": "#ffdad7",
+                    "on-primary-container": "#7b7979",
+                    "on-secondary-fixed-variant": "#454747",
+                    "primary-fixed": "#e5e2e1",
+                    "on-tertiary-container": "#b6615c",
+                    "primary": "#c9c6c5",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "secondary": "#c6c6c7",
+                    "tertiary": "#ffb3ad",
+                    "surface-container-low": "#1c1b1b",
+                    "surface-dim": "#141313",
+                    "inverse-primary": "#5f5e5e",
+                    "on-secondary": "#2f3131",
+                    "on-surface-variant": "#c4c7c7",
+                    "surface-container-high": "#2b2a2a",
+                    "outline-variant": "#444748",
+                    "on-background": "#e5e2e1",
+                    "surface-container-lowest": "#0e0e0e",
+                    "outline": "#8e9192",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#313030",
+                    "on-error": "#690005",
+                    "surface-variant": "#353434",
+                    "surface-tint": "#c9c6c5",
+                    "on-secondary-container": "#b4b5b5",
+                    "on-primary": "#313030",
+                    "secondary-container": "#454747",
+                    "primary-container": "#0a0a0a",
+                    "surface-container": "#201f1f",
+                    "on-tertiary-fixed": "#3d0506",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "secondary-fixed": "#e2e2e2",
+                    "surface-bright": "#3a3939",
+                    "inverse-surface": "#e5e2e1",
+                    "on-tertiary-fixed-variant": "#77302d",
+                    "on-primary-fixed-variant": "#474646",
+                    "tertiary-container": "#200001",
+                    "on-surface": "#e5e2e1",
+                    "tertiary-fixed-dim": "#ffb3ad"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "label-caps": ["Inter"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["84px", {"lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #0a0a0a;
+            position: relative;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><filter id="noiseFilter"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(%23noiseFilter)"/></svg>');
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 10;
+        }
+        
+        .glow-bg {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 150vw;
+            height: 150vw;
+            background: radial-gradient(circle, rgba(74, 14, 14, 0.15) 0%, rgba(10, 10, 10, 0) 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glass-card {
+            background: rgba(20, 19, 19, 0.6);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.8);
+        }
+
+        .reveal-button {
+            transition: all 0.5s ease-in-out;
+            box-shadow: inset 0 0 10px rgba(255, 179, 173, 0.2);
+        }
+        
+        .reveal-button:hover {
+            box-shadow: inset 0 0 20px rgba(255, 179, 173, 0.5), 0 0 15px rgba(255, 179, 173, 0.3);
+        }
+
+        /* Initial State Hidden */
+        #revealed-content {
+            display: none;
+            opacity: 0;
+            transition: opacity 1s ease-in;
+        }
+        
+        .silhouette {
+            filter: brightness(0) drop-shadow(0 0 20px rgba(255, 179, 173, 0.3));
+            transition: filter 2s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-on-background min-h-screen flex flex-col md:hidden">
+<div class="glow-bg"></div>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-margin-mobile pt-16 pb-32 relative z-0 min-h-screen">
+<!-- INITIAL STATE: Silhouette -->
+<div class="flex flex-col items-center justify-center w-full h-full absolute inset-0 z-20" id="initial-state">
+<div class="glass-card rounded-xl p-8 flex flex-col items-center text-center max-w-sm w-full mx-auto relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-tertiary/10 rounded-full blur-2xl"></div>
+<div class="w-48 h-48 mb-8 relative">
+<img class="object-cover w-full h-full rounded-full silhouette" data-alt="A completely darkened, mysterious silhouette of an unknown celestial body or whimsical structure against a pitch black cosmic background. The shape hints at a playful planet. The lighting is non-existent on the subject, only a very faint, deep burgundy cinematic rim light suggests its presence in the dark void." id="planet-silhouette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwhR6LF0aSoYKXQ4gZbFndTxWGoBVUg5JEtVkJbk9JuAwrEueRLtvSKRbk3pFRJJoHw5JFjGLosZTwKzjDOzidUVpFa6bl21jcTEPiXMhJDEXqG6WQ-N4TbUuWkX1CXLATiku_iFI45wJzavPN4lnGufGbaw5QKQG5fdFU-3IgpDQlaOYztbi-7QHOzAY7poivyyY_2DlgWhtexrmpPfKm_C9Ce8ArkjneBf0dCsv4p-V3_wVkUcsJYQ"/>
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile tracking-tighter text-on-background mb-4">???</h1>
+<p class="font-label-caps text-label-caps text-tertiary mb-8 tracking-widest">REWARD: 30 STARS</p>
+<button class="reveal-button bg-surface-container-highest text-tertiary border border-white/10 rounded-full px-8 py-4 font-label-caps text-label-caps w-full flex items-center justify-center gap-2" onclick="revealSecret()">
+<span class="material-symbols-outlined">search</span>
+                     INVESTIGATE ANOMALY
+                 </button>
+</div>
+</div>
+<!-- REVEALED STATE -->
+<div class="w-full flex flex-col items-center justify-start pt-12 pb-24 z-10 w-full max-w-md mx-auto gap-8" id="revealed-content">
+<div class="text-center w-full mb-8">
+<p class="font-label-caps text-label-caps text-tertiary mb-2 animate-pulse">YOU FOUND THE SECRET PLANET 👀</p>
+<h1 class="font-display-lg text-headline-lg-mobile tracking-tighter text-on-background text-shadow-lg shadow-black">THE GREAT CAT &amp; RAT ARCHIVES 🐱🐀</h1>
+</div>
+<!-- Image Header -->
+<div class="w-full h-64 rounded-xl overflow-hidden glass-card relative mb-8">
+<img class="object-cover w-full h-full" data-alt="A whimsical, high-quality cinematic portrait of a dignified cat and a cunning rat posing together in a deeply atmospheric, dark space setting. The lighting is dramatic and moody, with soft red and gold light leaks cutting through the deep black background. The style is surreal, premium, and slightly playful, blending classic portraiture with subtle sci-fi elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAdyDj_FgTpbx4ct1QKnOGKYkB6wMqd0XzffaLHLX4_1bwrsvP_-wHTGQLFerFMgXo1viqngEvI4y77-69tZnuhe-mdV-2WpqIfBB42gGssoW8aGOZc7RBvwDiZd7pxoi5Cn5q76eS0YvjEwY1Ss-xhmRUJOtxuNJO-mN6I4N6ecMQzyBGPq80q7SsV0Ira9IuaWtOMKBVK51RX15sTxegV8qcl4iIpwJbRHyXxRM2t9etAKfE3l_yLA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+</div>
+<!-- Dossier Grid -->
+<div class="w-full grid grid-cols-1 gap-6">
+<!-- CAT VS RAT Section -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden border-l-4 border-l-tertiary">
+<h2 class="font-headline-md text-headline-md text-on-background mb-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">swords</span>
+                        CAT VS. RAT
+                    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Initial diplomatic relations between the feline and rodent sectors were fraught with tension, tactical ambushes, and territorial disputes over the warmth of the central reactor core.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container rounded-lg p-4 flex flex-col items-center justify-center text-center border border-white/5">
+<span class="material-symbols-outlined text-3xl text-outline mb-2">pets</span>
+<span class="font-label-caps text-label-caps text-on-surface">Tactical Superiority</span>
+</div>
+<div class="bg-surface-container rounded-lg p-4 flex flex-col items-center justify-center text-center border border-white/5">
+<span class="material-symbols-outlined text-3xl text-outline mb-2">pest_control</span>
+<span class="font-label-caps text-label-caps text-on-surface">Evasive Maneuvers</span>
+</div>
+</div>
+</div>
+<!-- Transition Element -->
+<div class="flex justify-center py-4">
+<div class="w-[1px] h-16 bg-gradient-to-b from-tertiary to-transparent relative">
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-tertiary shadow-[0_0_10px_rgba(255,179,173,0.8)]"></div>
+</div>
+</div>
+<!-- CLOSE SIBLINGS Section -->
+<div class="glass-card rounded-xl p-6 relative overflow-hidden border-r-4 border-r-tertiary">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary/5 rounded-full blur-2xl"></div>
+<h2 class="font-headline-md text-headline-md text-on-background mb-4 flex items-center gap-3 justify-end">
+                        CLOSE SIBLINGS ❤️
+                        <span class="material-symbols-outlined text-tertiary">favorite</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 text-right">
+                        Archival records confirm a paradigm shift. Hostilities ceased, replaced by an unbreakable bond, shared rations, and synchronized sleep cycles in the zero-g habitation pods.
+                    </p>
+<div class="w-full h-40 rounded-lg overflow-hidden border border-white/10 relative">
+<img class="object-cover w-full h-full opacity-80" data-alt="A heartwarming, deeply atmospheric cinematic shot of a cat and a rat curled up together sleeping peacefully. The scene is lit by a very soft, warm golden glow emanating from a nearby control panel in a dark, premium spaceship cabin. The surrounding environment is almost entirely pitch black, highlighting the intimate and unlikely friendship with a beautiful, cinematic depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4tbaEBBJovOn46db0x11HKeutPLJ6zH4VS-uYEH0aEeBFvCk49iMzL3_qBrQq5Yhcqd3eDGfhXqrUnT1AkPtr3Ca1RnHpiJrTHsQ4AI2J4uBKwp-5nGlzhnNge-cMY2t2y295HtBWtVagFQUfySHArUESbmRpFtFcelRxPpsdgnV9alB1Q78dR2R1TD_pYB6bxNO03HPkMzRDvJzY915UnTzjJglIpUDGdVDY8WuiQ20Yh2ddX73J1w"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface/80 to-transparent"></div>
+<div class="absolute bottom-3 left-4">
+<span class="font-label-caps text-label-caps text-tertiary">STATUS: INSEPARABLE</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-center">
+<button class="reveal-button bg-tertiary text-on-tertiary rounded-full px-8 py-4 font-label-caps text-label-caps shadow-[0_0_20px_rgba(255,179,173,0.3)]">
+                     COLLECT 30 STARS
+                 </button>
+</div>
+</div>
+</main>
+<script>
+        function revealSecret() {
+            const initialState = document.getElementById('initial-state');
+            const revealedContent = document.getElementById('revealed-content');
+            const silhouette = document.getElementById('planet-silhouette');
+            
+            // Visual transition effect
+            silhouette.style.filter = 'brightness(1) drop-shadow(0 0 40px rgba(255, 179, 173, 0.8))';
+            
+            setTimeout(() => {
+                initialState.style.opacity = '0';
+                setTimeout(() => {
+                    initialState.style.display = 'none';
+                    revealedContent.style.display = 'flex';
+                    // Trigger reflow
+                    void revealedContent.offsetWidth;
+                    revealedContent.style.opacity = '1';
+                }, 500);
+            }, 1000);
+        }
+    </script>
+</body></html>
