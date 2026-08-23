@@ -6,8 +6,10 @@ let mediaData = null;
 async function loadMedia() {
   try {
     const resp = await fetch('/data/media.json');
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     mediaData = await resp.json();
-  } catch {
+  } catch (err) {
+    console.error('Failed to load media.json:', err);
     mediaData = { photos: [], videos: [] };
   }
 }

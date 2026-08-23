@@ -6,8 +6,10 @@ let tracks = null;
 async function loadTracks() {
   try {
     const resp = await fetch('/data/music.json');
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     tracks = await resp.json();
-  } catch {
+  } catch (err) {
+    console.error('Failed to load music.json:', err);
     tracks = [];
   }
 }

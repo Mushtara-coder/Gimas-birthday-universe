@@ -6,8 +6,10 @@ let wishesData = null;
 async function loadWishes() {
   try {
     const resp = await fetch('/data/wishes.json');
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     wishesData = await resp.json();
-  } catch {
+  } catch (err) {
+    console.error('Failed to load wishes.json:', err);
     wishesData = [];
   }
 }
