@@ -13,7 +13,7 @@ export function renderBirthdayCore(container) {
         <p class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-6 anim-fade-in-up">CELEBRATION MODE</p>
 
         <h1 class="font-display-lg text-headline-lg md:text-display-lg tracking-tighter text-on-background mb-4 anim-fade-in-up anim-delay-200 text-shadow-glow">
-          HAPPY 19TH
+          HAPPY 21ST
         </h1>
         <h1 class="font-display-lg text-headline-lg md:text-display-lg tracking-tighter text-on-background mb-4 anim-fade-in-up anim-delay-400 text-shadow-glow">
           BIRTHDAY, GIMA!
@@ -25,7 +25,7 @@ export function renderBirthdayCore(container) {
 
         <div class="glass-card rounded-xl p-6 md:p-8 mb-8 anim-fade-in-up anim-delay-700">
           <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed italic">
-            19 years of being <span class="text-tertiary">kind to a fault</span>,
+            21 years of being <span class="text-tertiary">kind to a fault</span>,
             <span class="text-tertiary">playful</span>,
             <span class="text-tertiary">caring</span>,
             <span class="text-tertiary">gentle</span>,

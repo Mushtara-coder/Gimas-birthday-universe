@@ -18,7 +18,7 @@ export function renderHome(container) {
         </div>
 
         <div class="anim-fade-in-up anim-delay-1000">
-          <h1 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background mb-2">19 YEARS.</h1>
+          <h1 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background mb-2">21 YEARS.</h1>
         </div>
 
         <div class="anim-fade-in-up anim-delay-1500">
@@ -35,7 +35,7 @@ export function renderHome(container) {
 
         <div class="pt-8 anim-fade-in-up anim-delay-3000">
           <div class="w-12 h-px bg-white/20 mx-auto mb-8"></div>
-          <h2 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background text-shadow-glow mb-4">HAPPY 19TH BIRTHDAY, GIMA ❤️</h2>
+          <h2 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background text-shadow-glow mb-4">HAPPY 21ST BIRTHDAY, GIMA ❤️</h2>
           <p class="font-body-lg text-body-lg text-on-surface-variant italic font-headline-md">
             "From your family, your friends, and everyone lucky enough to know you."
           </p>

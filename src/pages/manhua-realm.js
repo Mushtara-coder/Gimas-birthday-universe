@@ -5,7 +5,7 @@ const CHAPTERS = [
   {
     id: 'awakening',
     title: 'THE AWAKENING REALM',
-    subtitle: 'Chapter 19 — The Birthday Quest',
+    subtitle: 'Chapter 21 — The Birthday Quest',
     unlockText: 'CHAPTER UNLOCKED!',
     panels: [
       {
@@ -26,7 +26,7 @@ const CHAPTERS = [
         bg: 'from-purple-900/20 via-surface to-surface',
         shape: 'burst',
         shapeColor: 'rgba(255, 179, 173, 0.3)',
-        text: 'And so the Birthday Quest begins — a journey through 19 realms of wonder.',
+        text: 'And so the Birthday Quest begins — a journey through 21 realms of wonder.',
         speaker: null,
         levelUp: true,
       },
@@ -115,7 +115,7 @@ export function renderManhuaRealm(container) {
       <div class="max-w-2xl mx-auto">
         <div class="text-center mb-8 anim-fade-in-up">
           <p class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-4">📖 MANHUA REALM</p>
-          <h1 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background mb-2">CHAPTER 19</h1>
+          <h1 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background mb-2">CHAPTER 21</h1>
           <p class="font-body-lg text-body-lg text-on-surface-variant italic font-headline-md">THE BIRTHDAY QUEST</p>
         </div>
 
@@ -337,7 +337,7 @@ function showCompletionBanner() {
       <div class="relative z-10">
         <div class="text-5xl mb-4 anim-float">🎉</div>
         <p class="font-label-caps text-label-caps text-gold tracking-[0.3em] mb-3">CHAPTER COMPLETE</p>
-        <p class="font-headline-md text-headline-md text-on-background mb-2">+19 YEARS UNLOCKED</p>
+        <p class="font-headline-md text-headline-md text-on-background mb-2">+21 YEARS UNLOCKED</p>
         <p class="text-on-surface-variant text-sm mb-6">You have traversed all realms of the Birthday Quest.</p>
         ${claimed ? `
           <div class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gold/10 border border-gold/20">
@@ -355,7 +355,7 @@ function showCompletionBanner() {
   const claimBtn = document.getElementById('claim-bonus-btn');
   if (claimBtn) {
     claimBtn.addEventListener('click', () => {
-      const success = addStars(19, 'manhua-realm');
+      const success = addStars(21, 'manhua-realm');
       if (success) {
         claimed = true;
         showCompletionBanner();
