@@ -1,6 +1,6 @@
 # GIMA'S BIRTHDAY UNIVERSE 🌟
 
-A cinematic, immersive birthday web experience built for Gima's 19th birthday. A dark, elegant universe where every section is a destination — from celebration effects to playable games, a photo gallery, a music player, birthday wishes, and hidden secrets.
+A cinematic, immersive birthday web experience built for Gima's 21st birthday. A dark, elegant universe where every section is a destination — from celebration effects to playable games, a photo gallery, a music player, birthday wishes, and hidden secrets.
 
 ## Getting Started
 

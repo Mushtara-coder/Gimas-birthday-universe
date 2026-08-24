@@ -25,7 +25,7 @@ export function renderHub(container) {
   container.innerHTML = `
     <div class="min-h-screen flex flex-col items-center justify-center px-5 py-16 relative">
       <div class="text-center mb-16 anim-fade-in-up">
-        <p class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-4">🌟 HAPPY 19TH BIRTHDAY, GIMA 🎂</p>
+        <p class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-4">🌟 HAPPY 21ST BIRTHDAY, GIMA 🎂</p>
         <h1 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background mb-2">YOUR UNIVERSE</h1>
         <p class="font-body-md text-body-md text-on-surface-variant">Choose a destination</p>
       </div>

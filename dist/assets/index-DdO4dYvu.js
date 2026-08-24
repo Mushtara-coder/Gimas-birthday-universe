@@ -92,13 +92,13 @@
       </div>
 
       <div class="absolute bottom-8 left-0 right-0 text-center anim-fade-in anim-delay-2000">
-        <p class="font-label-caps text-label-caps text-on-surface-variant/30 tracking-widest">HAPPY 19TH BIRTHDAY</p>
+        <p class="font-label-caps text-label-caps text-on-surface-variant/30 tracking-widest">HAPPY 21ST BIRTHDAY</p>
       </div>
     </div>
   `;const t=document.getElementById("welcome-content");requestAnimationFrame(()=>{t.style.transition="opacity 0.8s ease, transform 0.8s ease",t.style.opacity="1",t.style.transform="scale(1)"});const n=document.getElementById("enter-btn");n==null||n.addEventListener("click",()=>{Ce("hub");const s=document.getElementById("welcome-page");s?(s.style.transition="opacity 0.6s ease, transform 0.6s ease",s.style.opacity="0",s.style.transform="scale(1.05)",setTimeout(()=>$("hub"),600)):$("hub")})}function Xe(){const e=N(),a=[{id:"birthday",label:"Birthday Core",icon:"🌟",desc:"Celebrate!",color:"#ffb3ad"},{id:"memory",label:"Memory Orbit",icon:"📸",desc:"Moments",color:"#c0c0c0"},{id:"manhua",label:"Manhua Realm",icon:"📖",desc:"Read",color:"#a882ff"},{id:"arcade",label:"Gima's Arcade",icon:"🎮",desc:"Play",color:"#82dca0"},{id:"fm",label:"Gima FM",icon:"🎧",desc:"Listen",color:"#82b4ff"},{id:"messages",label:"Messages From Home",icon:"💌",desc:"Read",color:"#d4af37"}];return e.secretPlanetDiscovered?a.push({id:"secret-planet",label:"Secret Planet",icon:"👀",desc:"Found!",color:"#ffb3ad"}):a.push({id:"secret-planet",label:"???",icon:"❓",desc:"??",color:"#444748"}),a}function Ke(e){M("hub"),e.innerHTML=`
     <div class="min-h-screen flex flex-col items-center justify-center px-5 py-16 relative">
       <div class="text-center mb-16 anim-fade-in-up">
-        <p class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-4">🌟 HAPPY 19TH BIRTHDAY, GIMA 🎂</p>
+        <p class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-4">🌟 HAPPY 21ST BIRTHDAY, GIMA 🎂</p>
         <h1 class="font-display-lg text-headline-lg md:text-headline-lg tracking-tight text-on-background mb-2">YOUR UNIVERSE</h1>
         <p class="font-body-md text-body-md text-on-surface-variant">Choose a destination</p>
       </div>

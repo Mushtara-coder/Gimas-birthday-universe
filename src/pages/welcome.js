@@ -36,7 +36,7 @@ export function renderWelcome(container) {
       </div>
 
       <div class="absolute bottom-8 left-0 right-0 text-center anim-fade-in anim-delay-2000">
-        <p class="font-label-caps text-label-caps text-on-surface-variant/30 tracking-widest">HAPPY 19TH BIRTHDAY</p>
+        <p class="font-label-caps text-label-caps text-on-surface-variant/30 tracking-widest">HAPPY 21ST BIRTHDAY</p>
       </div>
     </div>
   `;
