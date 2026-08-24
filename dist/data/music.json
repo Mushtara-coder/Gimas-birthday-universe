@@ -1,0 +1,23 @@
+[
+  {
+    "id": "track-01",
+    "title": "I'll Find You",
+    "artist": "Lecrae ft. Tori Kelly",
+    "src": "/assets/audio/I'll find you by Lacrae ft Tori Kelly.mp3",
+    "duration": ""
+  },
+  {
+    "id": "track-02",
+    "title": "Pray",
+    "artist": "Limoblaze",
+    "src": "/assets/audio/Pray by Limoblaze.mp3",
+    "duration": ""
+  },
+  {
+    "id": "track-03",
+    "title": "Sunshine and Laughter",
+    "artist": "Limoblaze",
+    "src": "/assets/audio/Sunshine and laughter by Limoblaze.mp3",
+    "duration": ""
+  }
+]

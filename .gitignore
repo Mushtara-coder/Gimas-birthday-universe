@@ -1,2 +1,2 @@
-dist
+git add -f dist
 node_modules
